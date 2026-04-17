@@ -1,0 +1,68 @@
+:root {
+  --bg-dark: #0a0e17;
+  --bg-panel: rgba(20, 26, 40, 0.6);
+  --primary-cyan: #00f0ff;
+  --primary-cyan-glow: rgba(0, 240, 255, 0.3);
+  --accent-red: #ff3366;
+  --text-main: #f0f4f8;
+  --text-muted: #8a9bb2;
+  --border-light: rgba(255, 255, 255, 0.08);
+  font-family: 'Inter', system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color: var(--text-main);
+  background-color: var(--bg-dark);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background-color: var(--bg-dark);
+  color: var(--text-main);
+  overflow-x: hidden;
+  /* subtle animated background */
+  background-image: 
+    radial-gradient(circle at 15% 50%, rgba(0, 240, 255, 0.04), transparent 25%),
+    radial-gradient(circle at 85% 30%, rgba(255, 51, 102, 0.04), transparent 25%);
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--bg-dark); 
+}
+::-webkit-scrollbar-thumb {
+  background: #1e293b; 
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--primary-cyan); 
+}
+
+/* Glassmorphism Utilities */
+.glass-panel {
+  background: var(--bg-panel);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid var(--border-light);
+  border-radius: 12px;
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.3);
+}
+
+.text-cyan { color: var(--primary-cyan); }
+.text-red { color: var(--accent-red); }
+.text-muted { color: var(--text-muted); }
+
+.flex-center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
